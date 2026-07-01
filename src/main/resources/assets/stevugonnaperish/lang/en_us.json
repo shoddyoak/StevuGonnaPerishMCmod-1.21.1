@@ -1,0 +1,13 @@
+{
+  "itemGroup.stevugonnaperish": "Example Mod Tab",
+  "block.stevugonnaperish.example_block": "Example Block",
+  "item.stevugonnaperish.example_item": "Example Item",
+
+  "stevugonnaperish.configuration.title": "Stevu Gonna Perish Configs",
+  "stevugonnaperish.configuration.section.stevugonnaperish.common.toml": "Stevu Gonna Perish Configs",
+  "stevugonnaperish.configuration.section.stevugonnaperish.common.toml.title": "Stevu Gonna Perish Configs",
+  "stevugonnaperish.configuration.items": "Item List",
+  "stevugonnaperish.configuration.logDirtBlock": "Log Dirt Block",
+  "stevugonnaperish.configuration.magicNumberIntroduction": "Magic Number Text",
+  "stevugonnaperish.configuration.magicNumber": "Magic Number"
+}
